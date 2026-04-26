@@ -39,7 +39,7 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@gsknnft/skill-safe": "link:../skill-safe"
+    "@gsknnft/skill-safe": "git+https://github.com/gsknnft/skill-safe-core.git#main"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
